@@ -2,9 +2,9 @@
 
 [Libro](../README.md) · [Mapa](../MAPA.md)
 
-Puedes empezar sin haber programado. Para los ejercicios basta papel y lápiz. La práctica de terminal usa Windows y PowerShell.
+Puedes empezar sin haber programado. El nivel 0 empieza con papel y lápiz. El nivel 1 incluye instalación y prácticas en el equipo. La práctica de terminal usa Windows y PowerShell.
 
 * [Nivel 0 · Fundamentos de computación](nivel-0/README.md)
-* Nivel 1 · Introducción a Rust (previsto)
+* [Nivel 1 · Introducción a Rust](nivel-1/README.md)
 * Nivel 2 · Fundamentos de programación (previsto)
 * Nivel 3 · Propiedad y memoria (previsto)

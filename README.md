@@ -2,7 +2,7 @@
 
 **[Abrir el nivel 0 · Fundamentos de computación](etapa-1/nivel-0/README.md)** · [Mapa de contenidos](MAPA.md)
 
-Cada etapa será un tomo independiente. Al entrar en uno, encontrarás los conocimientos necesarios para su primer ejemplo, una prueba de entrada y explicaciones breves de los términos que retoma. Las referencias a otros tomos servirán para profundizar. Solo el nivel 0 está desarrollado.
+Cada etapa será un tomo independiente. Al entrar en uno, encontrarás los conocimientos necesarios para su primer ejemplo, una prueba de entrada y explicaciones breves de los términos que retoma. Las referencias a otros tomos servirán para profundizar. Los niveles 0 y 1 están desarrollados. [Abrir el nivel 1 · Introducción a Rust](etapa-1/nivel-1/README.md).
 
 - [Etapa 1 · Principiante](etapa-1/README.md) — niveles 0 a 3
 - [Etapa 2 · Intermedio](etapa-2/README.md) — niveles 4 a 7

@@ -2,7 +2,7 @@
 
 [Libro](README.md) · [Índice del nivel 0](etapa-1/nivel-0/README.md)
 
-Cada fila identifica el capítulo que enseña un tema por primera vez. La última columna delimita la ampliación pendiente. Las etapas 2 a 5 tienen índice y alcance previstos. La etapa 1 tiene desarrollado el nivel 0. El siguiente capítulo previsto es la instalación y verificación de Rust en el nivel 1.
+Cada fila identifica el capítulo que enseña un tema por primera vez. La última columna delimita la ampliación pendiente. Las etapas 2 a 5 tienen índice y alcance previstos. La etapa 1 tiene desarrollados los niveles 0 y 1. [Índice del nivel 1](etapa-1/nivel-1/README.md). El nivel 2 profundizará en variables, tipos, expresiones y control de flujo.
 
 | Referencia | Contenido desarrollado | Evidencia de aprendizaje | Ampliación reservada |
 |---|---|---|---|
@@ -15,6 +15,21 @@ Cada fila identifica el capítulo que enseña un tema por primera vez. La últim
 | [E1.N0.07](etapa-1/nivel-0/07.md) | Máximo, empates y leyes de De Morgan. Comparaciones, booleanos, tablas de verdad, pseudocódigo, selección, bucles, terminación y depuración | Traza de credenciales | N2, implementación. N7, complejidad |
 | [E1.N0.08](etapa-1/nivel-0/08.md) | Mutaciones y taller de taladros. Integración y casos límite | Mostrador de préstamos y evaluación | N4, inventario con tipos propios. N5, biblioteca con búsquedas |
 | [E1.N0.09](etapa-1/nivel-0/09.md) | Casos mínimos y comprobación de saldos. Resolución, selección por casos e inducción elemental | Trazas, pruebas y clave razonada | N7, demostración de algoritmos |
+
+## Nivel 1 · Introducción a Rust
+
+| Referencia | Contenido desarrollado | Evidencia de aprendizaje | Ampliación reservada |
+|---|---|---|---|
+| [E1.N1.01](etapa-1/nivel-1/01.md) | Tipos estáticos, inferencia y seguridad de memoria | Predicción de tres programas | N3, propiedad y préstamos |
+| [E1.N1.02](etapa-1/nivel-1/02.md) | Rustup, toolchain, PATH y MSVC | Inventario de herramientas | N12, destinos y enlace |
+| [E1.N1.03](etapa-1/nivel-1/03.md) | rustc, archivos fuente y plantillas de impresión | Saludo en dos versiones | N2, expresiones |
+| [E1.N1.04](etapa-1/nivel-1/04.md) | Paquetes, crates, manifiesto y bloqueo | Localizar el manifiesto | N6, dependencias y espacios de trabajo |
+| [E1.N1.05](etapa-1/nivel-1/05.md) | VS Code, rust-analyzer, formato y Clippy | Editor frente al disco | N6, automatización |
+| [E1.N1.06](etapa-1/nivel-1/06.md) | E0308, E0384 y E0382 | Corrección de tres ejemplos | N2, mutabilidad. N3, movimientos |
+| [E1.N1.07](etapa-1/nivel-1/07.md) | Comprobación, construcción y perfiles | Comparación de ejecutables | N13, medición de rendimiento |
+| [E1.N1.08](etapa-1/nivel-1/08.md) | Git local, preparación, commits y remotos | Tres versiones de un archivo | N6, colaboración |
+| [E1.N1.09](etapa-1/nivel-1/09.md) | Lectura, fin de entrada y ficha interactiva | Tres pruebas y casos de consola | N4, Result. N6, pruebas |
+| [E1.N1.10](etapa-1/nivel-1/10.md) | Evaluación y soluciones con extensión de ciudad | Recibo y cuarto test | N2, tipos y control de flujo |
 
 ## Criterio para seguir escribiendo
 
