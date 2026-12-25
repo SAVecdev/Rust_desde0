@@ -1,0 +1,25 @@
+# Mapa editorial de Rust desde cero
+
+[Libro](README.md) · [Índice del nivel 0](etapa-1/nivel-0/README.md)
+
+Cada fila identifica el capítulo que enseña un tema por primera vez. La última columna delimita la ampliación pendiente. Las etapas 2 a 5 tienen índice y alcance previstos. La etapa 1 tiene desarrollado el nivel 0. El siguiente capítulo previsto es la instalación y verificación de Rust en el nivel 1.
+
+| Referencia | Contenido desarrollado | Evidencia de aprendizaje | Ampliación reservada |
+|---|---|---|---|
+| [E1.N0.01](etapa-1/nivel-0/01.md) | Abstracción y pedidos completos. Algoritmo, supuestos, entrada, estado, salida, variable, asignación, contrato e invariante | Simulación con moneda y tabla | N2, enlaces y mutabilidad en Rust |
+| [E1.N0.02](etapa-1/nivel-0/02.md) | CPU de papel, saltos y sección crítica. Hardware, software, dispositivos, CPU, registros, memoria, direcciones, caché, reloj | Traza de carga, resta y escritura | N3, pila y heap. N12, memoria virtual. N13, caché y medición |
+| [E1.N0.03](etapa-1/nivel-0/03.md) | Acarreo, divisiones sucesivas y orden de bytes. Bits, bytes, bases, signo, rangos, desbordamiento, fracciones y unidades | Conversiones manuales | N2, operaciones y tipos numéricos de Rust |
+| [E1.N0.04](etapa-1/nivel-0/04.md) | Codificación incorrecta e intervalos semiabiertos. ASCII, Unicode, UTF-8, grafemas, conversión decimal | Codificación de ñ y lectura de dígitos | N3, propiedad de cadenas. N5, procesamiento de texto |
+| [E1.N0.05](etapa-1/nivel-0/05.md) | Ámbito, retorno y pila de llamadas. Lectura de main, compilación, ensamblador, interpretación, sistema operativo, procesos, hilos y errores | Predicción de salidas | N1, herramientas. N8, sincronización |
+| [E1.N0.06](etapa-1/nivel-0/06.md) | Bytes reales, cortes UTF-8 y TryParse. Terminal, PowerShell, rutas, lectura, conversión, escritura y persistencia | Laboratorio libros.txt | N6, archivos desde Rust |
+| [E1.N0.07](etapa-1/nivel-0/07.md) | Máximo, empates y leyes de De Morgan. Comparaciones, booleanos, tablas de verdad, pseudocódigo, selección, bucles, terminación y depuración | Traza de credenciales | N2, implementación. N7, complejidad |
+| [E1.N0.08](etapa-1/nivel-0/08.md) | Mutaciones y taller de taladros. Integración y casos límite | Mostrador de préstamos y evaluación | N4, inventario con tipos propios. N5, biblioteca con búsquedas |
+| [E1.N0.09](etapa-1/nivel-0/09.md) | Casos mínimos y comprobación de saldos. Resolución, selección por casos e inducción elemental | Trazas, pruebas y clave razonada | N7, demostración de algoritmos |
+
+## Criterio para seguir escribiendo
+
+1. Buscar el término y sus equivalentes en el mapa. Si existe, formular qué habilidad nueva adquirirá el lector. Evitar copiar la explicación y el ejercicio originales.
+2. Al abrir una etapa, incluir una prueba de entrada y recuperar en el propio tomo solo las definiciones, herramientas y ejemplos mínimos para resolverla. Ningún enlace a otra etapa debe ser obligatorio.
+3. Marcar las menciones breves como recordatorios. Mantener una única explicación principal por concepto y enlazarla para quien quiera profundizar.
+4. Antes de cerrar un capítulo, registrar aquí su alcance real, evidencia y frontera con los siguientes niveles. Revisar los enlaces y comprobar los ejemplos ejecutables.
+
