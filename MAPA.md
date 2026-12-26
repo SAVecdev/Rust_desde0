@@ -2,7 +2,7 @@
 
 [Libro](README.md) · [Índice del nivel 0](etapa-1/nivel-0/README.md)
 
-Cada fila identifica el capítulo que enseña un tema por primera vez. La última columna delimita la ampliación pendiente. Las etapas 2 a 5 tienen índice y alcance previstos. La etapa 1 tiene desarrollados el capítulo de inicio y los niveles 0 y 1. [Índice del nivel 1](etapa-1/nivel-1/README.md). El nivel 2 profundizará en variables, tipos, expresiones y control de flujo.
+Cada fila identifica el capítulo que enseña un tema por primera vez. La última columna delimita la ampliación pendiente. Las etapas 2 a 5 tienen índice y alcance previstos. La etapa 1 tiene desarrollados el capítulo de inicio y los niveles 0, 1 y 2. [Índice del nivel 1](etapa-1/nivel-1/README.md). [Índice del nivel 2](etapa-1/nivel-2/README.md). El próximo nivel tratará la propiedad y la memoria.
 
 ## Inicio · Tu primer programa
 
@@ -38,6 +38,28 @@ Cada fila identifica el capítulo que enseña un tema por primera vez. La últim
 | [E1.N1.08](etapa-1/nivel-1/08.md) | Git local, preparación, commits y remotos. Mensajes de commit y recuperación con git restore | Tres versiones de un archivo | N6, colaboración |
 | [E1.N1.09](etapa-1/nivel-1/09.md) | Lectura, fin de entrada y ficha interactiva. Reparto de responsabilidades y marco con su prueba | Tres pruebas y casos de consola | N4, Result. N6, pruebas |
 | [E1.N1.10](etapa-1/nivel-1/10.md) | Evaluación y soluciones con extensión de ciudad. Banco de práctica con tres encargos | Recibo y cuarto test | N2, tipos y control de flujo |
+
+## Nivel 2 · Fundamentos de programación
+
+| Referencia | Contenido desarrollado | Evidencia | Ampliación reservada |
+|---|---|---|---|
+| [E1.N2.01](etapa-1/nivel-2/01.md) | Variables, mutabilidad y constantes | Programa turno y taller | N3, propiedad |
+| [E1.N2.02](etapa-1/nivel-2/02.md) | Ámbitos, shadowing y bloques | Programa etiqueta y taller | N3, duración de préstamos |
+| [E1.N2.03](etapa-1/nivel-2/03.md) | Enteros, límites y conversiones | Programa enteros y taller | N13, representación y rendimiento |
+| [E1.N2.04](etapa-1/nivel-2/04.md) | Decimales, booleanos, caracteres y texto | Programa medidas y taller | N5, Unicode |
+| [E1.N2.05](etapa-1/nivel-2/05.md) | Operadores, precedencia y cortocircuito | Programa reparto y taller | N7, análisis de algoritmos |
+| [E1.N2.06](etapa-1/nivel-2/06.md) | Tuplas, arrays, índices y porciones | Programa semana y taller | N3, slices |
+| [E1.N2.07](etapa-1/nivel-2/07.md) | Funciones, parámetros y valores de retorno | Programa cajas y taller | N4, Option |
+| [E1.N2.08](etapa-1/nivel-2/08.md) | Decisiones con if, else if y match | Programa taquilla y taller | N4, patrones |
+| [E1.N2.09](etapa-1/nivel-2/09.md) | Recorridos con for, rangos y acumuladores | Programa registro y taller | N5, iteradores |
+| [E1.N2.10](etapa-1/nivel-2/10.md) | Repeticiones con while, loop, break y continue | Programa busqueda y taller | N7, búsquedas |
+| [E1.N2.11](etapa-1/nivel-2/11.md) | Entrada, conversión y validación | Programa cantidad y taller | N4, errores |
+| [E1.N2.12](etapa-1/nivel-2/12.md) | Recursividad y pila de llamadas | Programa factorial y taller | N7, recursión y complejidad |
+| [E1.N2.13](etapa-1/nivel-2/13.md) | Proyecto 1 · Calculadora de dos operandos | Programa calculadora y taller | N4, Result |
+| [E1.N2.14](etapa-1/nivel-2/14.md) | Proyecto 2 · Conversor de temperaturas | Programa conversor y taller | N6, pruebas |
+| [E1.N2.15](etapa-1/nivel-2/15.md) | Proyecto 3 · Adivina el número | Programa adivina y taller | N7, búsqueda binaria |
+| [E1.N2.16](etapa-1/nivel-2/16.md) | Proyecto 4 · Simulador de cajero | Programa cajero y taller | N4, modelado de estado |
+| [E1.N2.17](etapa-1/nivel-2/17.md) | Evaluación integradora y soluciones | Sala, entradas y cuenta regresiva | N3, copia y movimiento |
 
 ## Criterio para seguir escribiendo
 

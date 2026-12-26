@@ -7,5 +7,5 @@ Puedes empezar sin haber programado. El capítulo de inicio te lleva a ejecutar 
 * [Empieza aquí · Tu primer programa en Rust](inicio/README.md)
 * [Nivel 0 · Fundamentos de computación](nivel-0/README.md)
 * [Nivel 1 · Introducción a Rust](nivel-1/README.md)
-* Nivel 2 · Fundamentos de programación (previsto)
+* [Nivel 2 · Fundamentos de programación](nivel-2/README.md)
 * Nivel 3 · Propiedad y memoria (previsto)
