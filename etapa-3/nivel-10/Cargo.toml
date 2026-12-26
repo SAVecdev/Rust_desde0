@@ -1,0 +1,47 @@
+[package]
+name = "biblioteca"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.95"
+description = "API de una biblioteca: libros, socios y préstamos. Proyecto del nivel 10"
+publish = false
+
+[dependencies]
+anyhow = "1.0.105"
+argon2 = "0.6.0"
+axum = { version = "0.8.9", features = ["macros"] }
+futures = "0.3.34"
+getrandom = "0.4.4"
+serde = { version = "1.0.230", features = ["derive"] }
+serde_json = "1.0.157"
+sha2 = "0.11.3"
+sqlx = { version = "0.9.1", default-features = false, features = ["macros", "migrate", "runtime-tokio", "sqlite"] }
+thiserror = "2.0.24"
+tokio = { version = "1.52", features = ["macros", "net", "rt-multi-thread", "signal", "sync", "time"] }
+tokio-stream = { version = "0.1.19", features = ["sync"] }
+tokio-util = { version = "0.7.20", features = ["rt"] }
+tower = { version = "0.5.3", features = ["util"] }
+tower-http = { version = "0.7.1", features = ["catch-panic", "request-id", "timeout", "trace", "util"] }
+tracing = "0.1.45"
+tracing-subscriber = { version = "0.3.24", features = ["env-filter"] }
+
+[dev-dependencies]
+axum = { version = "0.8.9", features = ["ws"] }
+bytes = "1.12.2"
+http-body-util = "0.1.5"
+reqwest = { version = "0.13.5", default-features = false, features = ["json", "stream"] }
+tokio = { version = "1.52", features = ["io-util", "test-util"] }
+tokio-util = { version = "0.7.20", features = ["codec"] }
+tokio-tungstenite = "0.30.0"
+tower = { version = "0.5.3", features = ["limit", "load-shed", "util"] }
+
+[lints.rust]
+unsafe_code = "forbid"
+unused_must_use = "deny"
+
+# Argon2 es lento a propósito. Sin optimizar lo es de más, también al probar.
+[profile.dev.package.argon2]
+opt-level = 3
+
+[profile.dev.package.blake2]
+opt-level = 3

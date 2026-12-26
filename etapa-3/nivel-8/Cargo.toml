@@ -1,0 +1,21 @@
+[package]
+name = "indice"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.95"
+description = "Índice de palabras de una carpeta, en paralelo. Proyecto del nivel 8"
+publish = false
+
+[dependencies]
+anyhow = "1.0.105"
+clap = { version = "4.6.10", features = ["derive"] }
+ctrlc = "3.5.4"
+
+[dev-dependencies]
+loom = "0.7.3"
+proptest = "1.12.0"
+rayon = "1.12.0"
+
+[lints.rust]
+unsafe_code = "forbid"
+unused_must_use = "deny"
