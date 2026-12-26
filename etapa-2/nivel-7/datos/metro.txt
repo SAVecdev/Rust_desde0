@@ -1,0 +1,21 @@
+# Metro de una ciudad inventada.
+# Cada línea: estación ; estación ; minutos. Se viaja en los dos sentidos.
+
+# Línea 1
+Puerto ; Mercado ; 4
+Mercado ; Museo ; 3
+Museo ; Estación ; 2
+Estación ; Universidad ; 6
+
+# Línea 2
+Playa ; Mercado ; 5
+Mercado ; Estación ; 9
+Estación ; Hospital ; 2
+Hospital ; Estadio ; 7
+
+# Línea 3
+Museo ; Parque ; 4
+Parque ; Universidad ; 1
+
+# Tranvía del monte, sin conexión con el resto
+Mirador ; Ermita ; 12
