@@ -2,7 +2,7 @@
 
 [Libro](README.md) · [Índice del nivel 0](etapa-1/nivel-0/README.md)
 
-Cada fila identifica el capítulo que enseña un tema por primera vez. La última columna delimita la ampliación pendiente. Las etapas 2 a 5 tienen índice y alcance previstos. La etapa 1 tiene desarrollados el capítulo de inicio y los niveles 0, 1 y 2. [Índice del nivel 1](etapa-1/nivel-1/README.md). [Índice del nivel 2](etapa-1/nivel-2/README.md). El próximo nivel tratará la propiedad y la memoria.
+Cada fila identifica el capítulo que enseña un tema por primera vez. La última columna delimita la ampliación pendiente. Las etapas 2 a 5 tienen índice y alcance previstos. La etapa 1 está completa: el capítulo de inicio y los niveles 0, 1, 2 y 3. [Índice del nivel 1](etapa-1/nivel-1/README.md). [Índice del nivel 2](etapa-1/nivel-2/README.md). [Índice del nivel 3](etapa-1/nivel-3/README.md). El próximo nivel será el 4, ya en la etapa 2.
 
 ## Inicio · Tu primer programa
 
@@ -43,23 +43,39 @@ Cada fila identifica el capítulo que enseña un tema por primera vez. La últim
 
 | Referencia | Contenido desarrollado | Evidencia | Ampliación reservada |
 |---|---|---|---|
-| [E1.N2.01](etapa-1/nivel-2/01.md) | Variables, mutabilidad y constantes | Programa turno y taller | N3, propiedad |
-| [E1.N2.02](etapa-1/nivel-2/02.md) | Ámbitos, shadowing y bloques | Programa etiqueta y taller | N3, duración de préstamos |
-| [E1.N2.03](etapa-1/nivel-2/03.md) | Enteros, límites y conversiones | Programa enteros y taller | N13, representación y rendimiento |
-| [E1.N2.04](etapa-1/nivel-2/04.md) | Decimales, booleanos, caracteres y texto | Programa medidas y taller | N5, Unicode |
-| [E1.N2.05](etapa-1/nivel-2/05.md) | Operadores, precedencia y cortocircuito | Programa reparto y taller | N7, análisis de algoritmos |
-| [E1.N2.06](etapa-1/nivel-2/06.md) | Tuplas, arrays, índices y porciones | Programa semana y taller | N3, slices |
-| [E1.N2.07](etapa-1/nivel-2/07.md) | Funciones, parámetros y valores de retorno | Programa cajas y taller | N4, Option |
-| [E1.N2.08](etapa-1/nivel-2/08.md) | Decisiones con if, else if y match | Programa taquilla y taller | N4, patrones |
-| [E1.N2.09](etapa-1/nivel-2/09.md) | Recorridos con for, rangos y acumuladores | Programa registro y taller | N5, iteradores |
-| [E1.N2.10](etapa-1/nivel-2/10.md) | Repeticiones con while, loop, break y continue | Programa busqueda y taller | N7, búsquedas |
-| [E1.N2.11](etapa-1/nivel-2/11.md) | Entrada, conversión y validación | Programa cantidad y taller | N4, errores |
-| [E1.N2.12](etapa-1/nivel-2/12.md) | Recursividad y pila de llamadas | Programa factorial y taller | N7, recursión y complejidad |
-| [E1.N2.13](etapa-1/nivel-2/13.md) | Proyecto 1 · Calculadora de dos operandos | Programa calculadora y taller | N4, Result |
-| [E1.N2.14](etapa-1/nivel-2/14.md) | Proyecto 2 · Conversor de temperaturas | Programa conversor y taller | N6, pruebas |
-| [E1.N2.15](etapa-1/nivel-2/15.md) | Proyecto 3 · Adivina el número | Programa adivina y taller | N7, búsqueda binaria |
-| [E1.N2.16](etapa-1/nivel-2/16.md) | Proyecto 4 · Simulador de cajero | Programa cajero y taller | N4, modelado de estado |
-| [E1.N2.17](etapa-1/nivel-2/17.md) | Evaluación integradora y soluciones | Sala, entradas y cuenta regresiva | N3, copia y movimiento |
+| [E1.N2.01](etapa-1/nivel-2/01.md) | Variables, mutabilidad y constantes. Avisos de mut y de variable sin usar, E0381 y trazas | Programa turno y taller | N3, propiedad |
+| [E1.N2.02](etapa-1/nivel-2/02.md) | Ámbitos, shadowing y bloques. Contador que no avanza y E0425 | Programa etiqueta y taller | N3, duración de préstamos |
+| [E1.N2.03](etapa-1/nivel-2/03.md) | Enteros, límites y conversiones. Criterio para elegir tipo, desbordamiento según el perfil y riesgos de as | Programa enteros y taller | N13, representación y rendimiento |
+| [E1.N2.04](etapa-1/nivel-2/04.md) | Decimales, booleanos, caracteres y texto. Dinero en céntimos, formato de números y clasificación de caracteres | Programa medidas y taller | N5, Unicode |
+| [E1.N2.05](etapa-1/nivel-2/05.md) | Operadores, precedencia y cortocircuito. Usos del resto, porcentajes con enteros y condiciones con nombre | Programa reparto y taller | N7, análisis de algoritmos |
+| [E1.N2.06](etapa-1/nivel-2/06.md) | Tuplas, arrays, índices y porciones. Tablas de dos dimensiones y accesos fuera de rango | Programa semana y taller | N3, slices |
+| [E1.N2.07](etapa-1/nivel-2/07.md) | Funciones, parámetros y valores de retorno. Diseño en cuatro pasos y parámetros por copia | Programa cajas y taller | N4, Option |
+| [E1.N2.08](etapa-1/nivel-2/08.md) | Decisiones con if, else if y match. Rangos, guardas, tablas de decisión, if let y retornos tempranos | Programa taquilla y taller | N4, patrones |
+| [E1.N2.09](etapa-1/nivel-2/09.md) | Recorridos con for, rangos y acumuladores. Cuatro moldes de bucle y mostrador de la biblioteca en Rust | Programas registro y mostrador, y taller | N5, iteradores |
+| [E1.N2.10](etapa-1/nivel-2/10.md) | Repeticiones con while, loop, break y continue. Elección del bucle, terminación y cifras de un número | Programa busqueda y taller | N7, búsquedas |
+| [E1.N2.11](etapa-1/nivel-2/11.md) | Entrada, conversión y validación. Validación separada del teclado y varios datos por línea | Programa cantidad y taller | N4, errores |
+| [E1.N2.12](etapa-1/nivel-2/12.md) | Recursividad y pila de llamadas. Traza sangrada, Euclides y coste de Fibonacci | Programa factorial y taller | N7, recursión y complejidad |
+| [E1.N2.13](etapa-1/nivel-2/13.md) | Proyecto 1 · Calculadora de dos operandos. Módulo compartido y alcance de una prueba | Programa calculadora y taller | N4, Result |
+| [E1.N2.14](etapa-1/nivel-2/14.md) | Proyecto 2 · Conversor de temperaturas. Tres clases de evidencia y tabla de valores | Programa conversor y taller | N6, pruebas |
+| [E1.N2.15](etapa-1/nivel-2/15.md) | Proyecto 3 · Adivina el número. Azar aislado y comprobación de los cien secretos | Programa adivina y taller | N7, búsqueda binaria |
+| [E1.N2.16](etapa-1/nivel-2/16.md) | Proyecto 4 · Simulador de cajero. Comprobar, calcular, guardar e invariante de saldo | Programa cajero y taller | N4, modelado de estado |
+| [E1.N2.17](etapa-1/nivel-2/17.md) | Evaluación integradora y soluciones. Banco de tres encargos y lista de control | Sala, entradas y cuenta regresiva | N3, copia y movimiento |
+
+## Nivel 3 · Propiedad y memoria
+
+| Referencia | Contenido desarrollado | Evidencia | Ampliación reservada |
+|---|---|---|---|
+| [E1.N3.01](etapa-1/nivel-3/01.md) | Pila, montículo, marcos, punteros, longitud y capacidad. Textos fijos en el ejecutable | Medición de tamaños y dibujo de la memoria | N12, memoria virtual y asignadores |
+| [E1.N3.02](etapa-1/nivel-3/02.md) | Tres reglas de propiedad, liberación al salir del ámbito y drop | Traza de vidas | N4, tipos propios. N8, propiedad compartida |
+| [E1.N3.03](etapa-1/nivel-3/03.md) | Movimiento, tipos que se copian y clone. E0382 | Ficha entre dos manos | N4, derive de Copy y Clone |
+| [E1.N3.04](etapa-1/nivel-3/04.md) | Referencias compartidas, desreferencia y parámetros prestados. E0596 y E0507 | Contador de vocales | N5, genéricos y traits |
+| [E1.N3.05](etapa-1/nivel-3/05.md) | Referencias exclusivas, último uso, E0499, E0502 y E0506. Intercambio de valores | Corrección de un saldo | N8, mutabilidad interior y sincronización |
+| [E1.N3.06](etapa-1/nivel-3/06.md) | Vec, crecimiento, tres recorridos y órdenes habituales | Lista de espera | N5, colecciones e iteradores |
+| [E1.N3.07](etapa-1/nivel-3/07.md) | Rebanadas de listas y de texto, char_indices y cortes UTF-8 | Primera palabra sin copiar | N5, procesamiento de texto |
+| [E1.N3.08](etapa-1/nivel-3/08.md) | Referencias colgantes, tiempos de vida en funciones, elisión y 'static | Elegir el texto más largo | N5, tiempos de vida en tipos |
+| [E1.N3.09](etapa-1/nivel-3/09.md) | Método de cuatro preguntas y ocho errores, del E0382 al E0597 | Banco de ocho errores | N8, casos con varios hilos |
+| [E1.N3.10](etapa-1/nivel-3/10.md) | Biblioteca con vistas del original y prueba de que no copia | Separador de palabras y cinco pruebas | N5, mapas. N6, archivos |
+| [E1.N3.11](etapa-1/nivel-3/11.md) | Evaluación del nivel y cierre de la etapa | Registro de devoluciones con pruebas | N4, tipos propios |
 
 ## Criterio para seguir escribiendo
 

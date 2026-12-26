@@ -36,19 +36,53 @@ code .
 
 Anota la ubicación que aparece. Si la orden code no está disponible, abre esa misma carpeta desde Archivo → Abrir carpeta en tu editor. Trabaja en la copia y lee los capítulos del original. Para volver a un ejemplo correcto, copia el bloque completo del capítulo en el archivo correspondiente, guarda y vuelve a ejecutar su orden. Cuando un bloque corto carece de `fn main()`, colócalo dentro de esa función salvo que defina otra función independiente.
 
-## Cómo leer el primer programa
+### El archivo de pruebas
+
+Muchos experimentos son programas cortos que se usan una vez. Para no crear un archivo por cada uno, reutiliza siempre el mismo. Créalo dentro de tu copia.
+
+```powershell
+New-Item -ItemType File -Path examples\prueba.rs
+```
+
+A partir de ahora, cuando un capítulo muestre un programa que no pertenece a un archivo concreto, pégalo en `examples\prueba.rs`, guarda y ejecuta:
+
+```powershell
+cargo run --quiet --example prueba
+```
+
+Los fragmentos sin `fn main()` van dentro de una. Escribe `fn main() {` encima y `}` debajo. Los que incluyen `#[test]` se comprueban con `cargo test --example prueba`.
+
+Los mensajes de error aparecen como los verás tú, con la ruta `examples\prueba.rs`. Cuando el compilador añade listas muy largas, las cortamos con el signo `…`.
+
+## Lo que ya traes de los niveles anteriores
+
+Este programa resume lo que necesitas recordar. Si alguna línea te resulta extraña, vuelve al capítulo indicado antes de seguir.
 
 ```rust
+fn doble(n: u32) -> u32 {
+    n * 2
+}
+
 fn main() {
     // Un comentario explica una decisión al lector.
     let nombre = "Ana";
-    println!("Hola, {nombre}");
+    println!("{nombre} tiene {} entradas", doble(3));
 }
 ```
 
-`fn` indica que empieza la definición de una función. `main` es el punto por donde entra la ejecución de esta aplicación. Los paréntesis vacíos indican que no recibe parámetros declarados. Las llaves exteriores delimitan sus instrucciones. La sangría de cuatro espacios ayuda a leer qué está dentro del bloque. Desde `//` hasta el final de la línea hay un comentario. En un comentario de varias líneas puedes encerrar el texto entre `/*` y `*/`.
+```text
+Ana tiene 6 entradas
+```
 
-`let` asocia un nombre a un valor. Las comillas rectas delimitan el texto. `println!` es una macro que prepara una línea de salida. La exclamación distingue esta invocación de una llamada de función. Las llaves interiores de la plantilla se sustituyen por el valor del nombre. La línea resultante dice «Hola, Ana». La variante `println!("Hola, {}", nombre);` pone el valor en el primer hueco vacío. Para inspeccionar una estructura completa emplearemos `{:?}`. Cada punto y coma concluye una sentencia. El capítulo 2 explica por qué la última expresión de algunos bloques se escribe sin él.
+| Línea | Qué significa | Dónde se explica |
+|---|---|---|
+| `fn main()` | El punto por donde empieza el programa | [Empieza aquí](../inicio/README.md) |
+| `let nombre = "Ana";` | Da un nombre a un valor | [Empieza aquí](../inicio/README.md) |
+| `println!("{nombre}…")` | Muestra una línea. Las llaves se sustituyen por valores | [Nivel 1, capítulo 3](../nivel-1/03.md) |
+| `fn doble(n: u32) -> u32` | Una función que recibe un entero y devuelve otro | [Nivel 1, capítulo 6](../nivel-1/06.md) |
+| `n * 2`, sin punto y coma | El valor que entrega la función | [Nivel 1, capítulo 6](../nivel-1/06.md) |
+
+Hay una plantilla más que usaremos mucho: `{:?}`. Muestra un dato con el formato de depuración, pensado para quien programa. Sirve para inspeccionar listas, parejas y resultados que `{}` no sabe mostrar.
 
 ### Prueba de entrada
 
@@ -58,10 +92,18 @@ fn main() {
 
 Comprueba tus respuestas. Cargo utiliza el archivo guardado. El aforo inicial debe seguir disponible aunque cambie la cantidad libre. Para verificar un rechazo observa tanto el mensaje como el saldo posterior. Estas tres ideas guiarán los talleres.
 
+## Cómo está hecho cada capítulo
+
+1. **Pregunta de partida y predicción.** Escribe tu respuesta antes de ejecutar.
+2. **Experimento.** Un programa completo que puedes ejecutar tal cual.
+3. **Por qué y para qué.** Qué problema resuelve cada idea y cuándo no conviene.
+4. **Fallo provocado.** Lo rompes a propósito y lees el mensaje real.
+5. **Tropiezos habituales.** Una tabla para cuando algo no salga.
+6. **Repaso y taller.** Preguntas con respuesta y ejercicios con la solución plegada.
+
 ## Ruta de estudio
 
-En cada sesión intenta predecir primero la salida y ejecuta después. Toma nota del primer punto donde tu predicción y la observación se separan. Los talleres tienen la respuesta plegada al final del capítulo.
-
+En cada sesión toma nota del primer punto donde tu predicción y la observación se separan. Ahí está lo que te falta por entender. Calcula una sesión por capítulo y dos por proyecto. No pases a los proyectos con dudas en los capítulos 7 y 8: son los que más se usan después.
 
 ### Datos y representación
 
@@ -79,7 +121,7 @@ En cada sesión intenta predecir primero la salida y ejecuta después. Toma nota
 
 ### Repetición y entrada
 
-- [9. Recorridos con for, rangos y acumuladores](09.md) · ¿Cómo puedes obtener un total y una posición recorriendo las ventas una sola vez?
+- [9. Recorridos con for, rangos y acumuladores](09.md) · ¿Cómo puedes obtener un total y una posición recorriendo las ventas una sola vez? Incluye el mostrador de la biblioteca del nivel 0
 - [10. Repeticiones con while, loop, break y continue](10.md) · ¿Cómo detienes una búsqueda justo cuando sabes la respuesta?
 - [11. Entrada, conversión y validación](11.md) · ¿Cómo distingues una línea vacía, un número imposible y una petición excesiva?
 - [12. Recursividad y pila de llamadas](12.md) · ¿Qué queda pendiente cuando una función se llama a sí misma?
@@ -112,4 +154,47 @@ cargo fmt -- --check
 cargo clippy --offline --all-targets -- -D warnings
 ```
 
-La primera orden ejecuta las siete pruebas de los proyectos y cinco [pruebas de sesiones completas](tests/sesiones.rs). Cargo puede mostrar también grupos con cero pruebas. La segunda revisa el formato sin modificar los archivos. La tercera busca advertencias en todos los objetivos. Los componentes opcionales se instalan con `rustup component add rustfmt clippy` si faltan. Las pruebas de sesiones son material de comprobación para el docente. Los procesos y las colecciones que emplean se estudiarán en niveles posteriores.
+La primera orden ejecuta las siete pruebas de los proyectos y cinco [pruebas de sesiones completas](tests/sesiones.rs). Cargo puede mostrar también grupos con cero pruebas. La segunda revisa el formato sin modificar los archivos. La tercera busca advertencias en todos los objetivos. Los componentes opcionales se instalan con `rustup component add rustfmt clippy` si faltan. Las pruebas de sesiones arrancan cada programa, le envían respuestas y comprueban lo que muestra. No hace falta que entiendas su código todavía, porque usa procesos y colecciones que se estudian más adelante.
+
+## Glosario del nivel
+
+| Término | En pocas palabras | Capítulo |
+|---|---|---|
+| Acumulador | Variable que resume lo que ya has recorrido | [9](09.md) |
+| Ámbito | Zona donde un nombre existe | [2](02.md) |
+| Arreglo o *array* | Cantidad fija de elementos del mismo tipo | [6](06.md) |
+| Caso base | Situación que una recursión resuelve sin llamarse | [12](12.md) |
+| Cortocircuito | No mirar la segunda condición si la primera ya decide | [5](05.md) |
+| Desestructurar | Separar una tupla en sus piezas | [6](06.md) |
+| Enlace | Asociación entre un nombre y un valor | [1](01.md) |
+| Expresión | Código que produce un valor | [7](07.md) |
+| Firma | Nombre, parámetros y resultado de una función | [7](07.md) |
+| Guarda | Condición añadida a un patrón | [8](08.md) |
+| Invariante | Lo que se cumple antes y después de cada operación | [16](16.md) |
+| Mutabilidad | Permiso para cambiar un valor | [1](01.md) |
+| *Panic* | Detención del programa ante una situación imposible de continuar | [3](03.md) |
+| Porción o *slice* | Vista de una parte de los datos | [6](06.md) |
+| Sentencia | Instrucción que hace algo y no entrega un valor | [7](07.md) |
+| *Shadowing* | Un `let` que oculta a otro nombre igual | [2](02.md) |
+| Tupla | Cantidad fija de datos que pueden ser distintos | [6](06.md) |
+| Unidad, `()` | El valor que significa «nada que contar» | [2](02.md) |
+
+## Chuleta
+
+| Quiero… | Escribo |
+|---|---|
+| Un dato fijo | `const PRECIO: u32 = 275;` |
+| Un dato que cambia | `let mut saldo = 0;` |
+| Convertir sin perder datos | `u32::from(x)` o `u8::try_from(x)` |
+| Sumar sabiendo si cabe | `a.checked_add(b)` |
+| Mostrar dos decimales | `{:.2}` |
+| Mostrar céntimos con dos cifras | `{}.{:02}` |
+| Repetir del 1 al 10 | `for n in 1..=10` |
+| Valor y posición | `for (i, v) in lista.iter().enumerate()` |
+| Actuar solo si hay valor | `if let Some(x) = dato` |
+| Elegir entre varios casos | `match dato { … }` |
+| Convertir texto en número | `texto.trim().parse::<u32>()` |
+
+---
+
+[Etapa 1](../README.md) · [Empezar el capítulo 1](01.md) · [Continuar al nivel 3](../nivel-3/README.md)

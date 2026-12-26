@@ -474,7 +474,7 @@ Leche: 3
 Total: 5
 ```
 
-Fíjate en que el total no «sabe» nada del pan ni de la leche. Suma los dos números que escribiste en esa línea. Si cambias `Pan: 2` por `Pan: 10`, el total seguirá siendo 5. Evitar esa repetición es uno de los motivos por los que existen las variables, que verás más adelante.
+Fíjate en que el total no «sabe» nada del pan ni de la leche. Suma los dos números que escribiste en esa línea. Si cambias `Pan: 2` por `Pan: 10`, el total seguirá siendo 5. Evitar esa repetición es uno de los motivos por los que existen las variables, que verás en el [nivel 2](../nivel-2/01.md).
 
 **Solución 4.** El compilador te lleva por este camino:
 
