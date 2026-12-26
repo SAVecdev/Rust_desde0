@@ -1,6 +1,6 @@
 # Rust desde cero
 
-**[Abrir el nivel 0 · Fundamentos de computación](etapa-1/nivel-0/README.md)** · [Mapa de contenidos](MAPA.md)
+**[Empieza aquí · Tu primer programa en Rust](etapa-1/inicio/README.md)** · [Abrir el nivel 0 · Fundamentos de computación](etapa-1/nivel-0/README.md) · [Mapa de contenidos](MAPA.md)
 
 Cada etapa será un tomo independiente. Al entrar en uno, encontrarás los conocimientos necesarios para su primer ejemplo, una prueba de entrada y explicaciones breves de los términos que retoma. Las referencias a otros tomos servirán para profundizar. Los niveles 0 y 1 están desarrollados. [Abrir el nivel 1 · Introducción a Rust](etapa-1/nivel-1/README.md).
 

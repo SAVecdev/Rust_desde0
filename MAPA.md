@@ -2,7 +2,15 @@
 
 [Libro](README.md) · [Índice del nivel 0](etapa-1/nivel-0/README.md)
 
-Cada fila identifica el capítulo que enseña un tema por primera vez. La última columna delimita la ampliación pendiente. Las etapas 2 a 5 tienen índice y alcance previstos. La etapa 1 tiene desarrollados los niveles 0 y 1. [Índice del nivel 1](etapa-1/nivel-1/README.md). El nivel 2 profundizará en variables, tipos, expresiones y control de flujo.
+Cada fila identifica el capítulo que enseña un tema por primera vez. La última columna delimita la ampliación pendiente. Las etapas 2 a 5 tienen índice y alcance previstos. La etapa 1 tiene desarrollados el capítulo de inicio y los niveles 0 y 1. [Índice del nivel 1](etapa-1/nivel-1/README.md). El nivel 2 profundizará en variables, tipos, expresiones y control de flujo.
+
+## Inicio · Tu primer programa
+
+| Referencia | Contenido desarrollado | Evidencia de aprendizaje | Ampliación reservada |
+|---|---|---|---|
+| [E1.Inicio](etapa-1/inicio/README.md) | Programa, compilador y ejecutable. Primera instalación, cargo new y cargo run, println!, comentarios y lectura de errores | Programa propio y siete ejercicios | N0, qué ocurre dentro del equipo. N1, entorno, rustc y Cargo en detalle |
+
+## Nivel 0 · Fundamentos de computación
 
 | Referencia | Contenido desarrollado | Evidencia de aprendizaje | Ampliación reservada |
 |---|---|---|---|
