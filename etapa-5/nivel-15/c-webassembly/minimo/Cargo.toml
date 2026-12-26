@@ -1,0 +1,14 @@
+[package]
+name = "minimo"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.95"
+description = "Un módulo de WebAssembly sin ninguna ayuda"
+publish = false
+
+[lib]
+crate-type = ["cdylib"]
+
+[profile.release]
+opt-level = "s"
+strip = true

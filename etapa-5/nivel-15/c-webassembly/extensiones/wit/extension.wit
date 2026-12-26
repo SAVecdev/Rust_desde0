@@ -1,0 +1,13 @@
+package libro:extensiones@0.1.0;
+
+/// Lo que el programa principal ofrece a las extensiones.
+interface diario {
+    anotar: func(texto: string);
+}
+
+/// Lo que debe cumplir una extensión.
+world extension {
+    import diario;
+    export nombre: func() -> string;
+    export transformar: func(texto: string) -> result<string, string>;
+}

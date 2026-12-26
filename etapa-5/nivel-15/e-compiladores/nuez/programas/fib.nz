@@ -1,0 +1,7 @@
+fun fib(n) {
+    si n < 2 { n } sino { fib(n - 1) + fib(n - 2) }
+}
+
+fun principal() {
+    escribe fib(35);
+}

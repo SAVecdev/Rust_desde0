@@ -1,0 +1,23 @@
+# Escribe los números primos menores que cien.
+fun es_primo(n) {
+    si n < 2 { devuelve falso; }
+    sea d = 2;
+    mientras d * d <= n {
+        si n % d == 0 { devuelve falso; }
+        d = d + 1;
+    }
+    cierto
+}
+
+fun principal() {
+    sea n = 0;
+    sea cuantos = 0;
+    mientras n < 100 {
+        si es_primo(n) {
+            escribe n;
+            cuantos = cuantos + 1;
+        }
+        n = n + 1;
+    }
+    escribe cuantos;
+}

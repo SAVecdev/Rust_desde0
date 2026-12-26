@@ -1,0 +1,18 @@
+[package]
+name = "juego"
+version = "0.1.0"
+edition = "2024"
+
+[workspace]
+
+[dependencies]
+bevy = { version = "0.20.1", default-features = false, features = ["2d", "ui"] }
+
+# Las dependencias, rápidas también mientras desarrollamos.
+[profile.dev.package."*"]
+opt-level = 3
+
+[profile.release]
+lto = "thin"
+codegen-units = 1
+strip = true

@@ -1,0 +1,12 @@
+[package]
+name = "efecto"
+version = "0.1.0"
+edition = "2024"
+
+[workspace]
+
+[dependencies]
+bytemuck = { version = "1.25", features = ["derive"] }
+image = { version = "0.25", default-features = false, features = ["png"] }
+pollster = "1.0"
+wgpu = "31.0"

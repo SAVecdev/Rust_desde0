@@ -1,0 +1,11 @@
+[build]
+target = "thumbv7m-none-eabi"
+
+[target.thumbv7m-none-eabi]
+# Encaja el programa en la memoria del microcontrolador, según memory.x.
+rustflags = ["-C", "link-arg=-Tlink.x"]
+# «cargo run» arranca la placa emulada con un termómetro en el bus I2C.
+runner = """qemu-system-arm -machine lm3s6965evb -nographic
+-semihosting-config enable=on,target=native
+-device tmp105,address=0x48,bus=i2c,id=termometro
+-kernel"""

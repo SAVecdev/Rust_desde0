@@ -1,0 +1,12 @@
+fun area(lado) {
+    sea depurar = falso;
+    sea perimetro = lado * 4;
+    si depurar {
+        escribe perimetro;
+    }
+    lado * lado * (3 - 2) + 60 * 60 * 24
+}
+
+fun principal() {
+    escribe area(5);
+}

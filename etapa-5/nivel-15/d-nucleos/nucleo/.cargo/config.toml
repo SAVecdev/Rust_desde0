@@ -1,0 +1,6 @@
+[build]
+target = "riscv64imac-unknown-none-elf"
+
+[target.riscv64imac-unknown-none-elf]
+runner = "qemu-system-riscv64 -machine virt -m 128M -bios none -nographic -kernel"
+rustflags = ["-C", "link-arg=-Tenlace.ld"]

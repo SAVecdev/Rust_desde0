@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Editor de imágenes</title>
+    <link data-trunk rel="css" href="estilo.css" />
+    <link data-trunk rel="rust" data-target-name="editor" />
+  </head>
+  <body>
+    <h1>Editor de imágenes</h1>
+    <p>La imagen no sale de tu equipo: los filtros se ejecutan en esta página.</p>
+    <div class="mandos">
+      <label class="boton">Abrir imagen<input type="file" id="archivo" accept="image/*" /></label>
+      <label>Fuerza <input type="range" id="fuerza" min="0" max="100" value="100" /></label>
+    </div>
+    <div class="mandos" id="filtros">
+      <button data-filtro="gris">Gris</button>
+      <button data-filtro="invertir">Invertir</button>
+      <button data-filtro="aclarar">Aclarar</button>
+      <button data-filtro="desenfocar">Desenfocar</button>
+      <button data-filtro="bordes">Bordes</button>
+    </div>
+    <div class="mandos">
+      <button id="deshacer">Deshacer</button>
+      <button id="rehacer">Rehacer</button>
+      <button id="guardar">Guardar PNG</button>
+    </div>
+    <canvas id="lienzo" width="480" height="300"></canvas>
+    <p id="estado" role="status">Cargando…</p>
+    <script data-trunk src="pagina.js" type="module"></script>
+  </body>
+</html>

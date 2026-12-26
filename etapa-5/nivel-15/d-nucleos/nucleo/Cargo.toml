@@ -1,0 +1,32 @@
+[package]
+name = "nucleo"
+version = "0.1.0"
+edition = "2024"
+
+[workspace]
+
+# El arnés de pruebas normal necesita la biblioteca estándar.
+# Aquí cada prueba es un programa que arranca en la máquina emulada.
+[lib]
+test = false
+bench = false
+
+[[bin]]
+name = "nucleo"
+test = false
+bench = false
+
+[[test]]
+name = "memoria"
+harness = false
+
+[[test]]
+name = "tareas"
+harness = false
+
+[profile.dev]
+panic = "abort"
+
+[profile.release]
+panic = "abort"
+debug = 2

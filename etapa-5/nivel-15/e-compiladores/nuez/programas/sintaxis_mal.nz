@@ -1,0 +1,6 @@
+fun principal() {
+    sea x = 3 +;
+    escribe x
+    sea y = (4 * 2;
+    escribe y;
+}

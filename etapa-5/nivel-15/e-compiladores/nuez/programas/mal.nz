@@ -1,0 +1,8 @@
+fun doble(n) { n * 2 }
+
+fun principal() {
+    sea año = 2026;
+    sea par = doble(año) == cierto;
+    si año { escribe 1; }
+    escribe ano + doble(1, 2);
+}

@@ -1,0 +1,10 @@
+[package]
+name = "anfitrion"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+publish.workspace = true
+
+[dependencies]
+wasmtime = "52.0.1"
+wasmtime-wasi = "52.0.1"

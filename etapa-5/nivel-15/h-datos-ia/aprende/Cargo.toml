@@ -1,0 +1,9 @@
+[package]
+name = "aprende"
+version = "0.1.0"
+edition = "2024"
+
+[workspace]
+
+[profile.dev]
+opt-level = 2

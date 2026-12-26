@@ -1,0 +1,18 @@
+[package]
+name = "cofre"
+version = "0.1.0"
+edition = "2024"
+
+[workspace]
+
+[dependencies]
+argon2 = "0.6"
+chacha20poly1305 = "0.11"
+ed25519-dalek = "3"
+getrandom = "0.4"
+rpassword = "7"
+zeroize = "1.9"
+
+# Sin esto, preparar la clave en modo de desarrollo tarda varios segundos.
+[profile.dev.package."*"]
+opt-level = 3

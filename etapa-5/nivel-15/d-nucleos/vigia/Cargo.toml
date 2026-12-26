@@ -1,0 +1,10 @@
+[package]
+name = "vigia"
+version = "0.1.0"
+edition = "2024"
+
+[workspace]
+exclude = ["programa"]
+
+[dependencies]
+aya = "0.16"

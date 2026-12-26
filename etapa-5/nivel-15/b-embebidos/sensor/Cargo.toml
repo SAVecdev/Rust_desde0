@@ -1,0 +1,14 @@
+[package]
+name = "sensor"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.95"
+description = "Controlador de un termómetro I2C para cualquier placa"
+publish = false
+
+[dependencies]
+embedded-hal = "1.0.0"
+
+[lints.rust]
+unsafe_code = "forbid"
+unused_must_use = "deny"
