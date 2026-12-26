@@ -1,0 +1,17 @@
+error[E0277]: `String` no se puede resumir
+ --> tests/ui/texto.rs:5:13
+  |
+5 |     sensor: String,
+  |             ^^^^^^ no es una magnitud
+  |
+  = help: the trait `Magnitud` is not implemented for `String`
+  = note: si el campo no se debe resumir, márcalo con `#[resumir(omitir)]`
+  = help: the following other types implement trait `Magnitud`:
+            f32
+            f64
+            i16
+            i32
+            i8
+            u16
+            u32
+            u8

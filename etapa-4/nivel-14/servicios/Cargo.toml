@@ -1,0 +1,17 @@
+[package]
+name = "servicios"
+description = "Los programas: juntos en uno, o cada uno por su lado"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish = false
+
+[dependencies]
+adaptadores.workspace = true
+aplicacion.workspace = true
+dominio.workspace = true
+serde_json.workspace = true
+
+[lints]
+workspace = true

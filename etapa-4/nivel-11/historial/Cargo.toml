@@ -1,0 +1,18 @@
+[package]
+name = "historial"
+description = "Las últimas N muestras, sin pedir memoria, y su resumen"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish = false
+
+[dependencies]
+historial-derive = { path = "../historial-derive", version = "0.1.0" }
+
+[dev-dependencies]
+proptest.workspace = true
+trybuild.workspace = true
+
+[lints]
+workspace = true

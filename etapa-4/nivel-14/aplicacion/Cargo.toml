@@ -1,0 +1,14 @@
+[package]
+name = "aplicacion"
+description = "Lo que se puede pedir, y lo que hace falta para hacerlo"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish = false
+
+[dependencies]
+dominio.workspace = true
+
+[lints]
+workspace = true

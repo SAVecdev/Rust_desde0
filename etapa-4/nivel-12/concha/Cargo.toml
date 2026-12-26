@@ -1,0 +1,16 @@
+[package]
+name = "concha"
+description = "Un intérprete de órdenes pequeño, el proyecto del nivel 12"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish = false
+default-run = "concha"
+
+[dependencies]
+ctrlc.workspace = true
+
+[lints.rust]
+unsafe_code = "forbid"
+unused_must_use = "deny"

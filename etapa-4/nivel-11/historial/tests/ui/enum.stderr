@@ -1,0 +1,5 @@
+error: Resumir solo se puede derivar en un struct
+ --> tests/ui/enum.rs:4:6
+  |
+4 | enum Estado {
+  |      ^^^^^^

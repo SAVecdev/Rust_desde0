@@ -1,0 +1,18 @@
+[package]
+name = "fijo"
+description = "Textos de tamaño fijo sin biblioteca estándar, del capítulo 8"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish = false
+
+[features]
+default = ["std"]
+# Añade las funciones que devuelven `String`. Necesita un asignador.
+alloc = []
+# Añade la conversión desde y hacia los errores de `std::io`.
+std = ["alloc"]
+
+[lints]
+workspace = true

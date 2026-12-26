@@ -1,0 +1,21 @@
+[workspace]
+members = ["dominio", "aplicacion", "adaptadores", "servicios", "taller"]
+resolver = "3"
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.101"
+license = "MIT OR Apache-2.0"
+
+[workspace.dependencies]
+adaptadores = { path = "adaptadores" }
+aplicacion = { path = "aplicacion" }
+dominio = { path = "dominio" }
+proptest = "1.12.0"
+serde = { version = "1.0.230", features = ["derive"] }
+serde_json = "1.0.157"
+
+[workspace.lints.rust]
+unsafe_code = "forbid"
+unused_must_use = "deny"

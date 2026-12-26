@@ -1,0 +1,14 @@
+[package]
+name = "dominio"
+description = "Las reglas de la biblioteca. No depende de nada"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish = false
+
+[dev-dependencies]
+proptest.workspace = true
+
+[lints]
+workspace = true

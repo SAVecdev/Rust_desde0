@@ -1,0 +1,26 @@
+[package]
+name = "taller"
+description = "Los experimentos de los capítulos del nivel 13"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish = false
+
+[dev-dependencies]
+bumpalo.workspace = true
+criterion.workspace = true
+crossbeam-utils.workspace = true
+memchr.workspace = true
+rayon.workspace = true
+
+[lib]
+# Los bancos de pruebas están en `benches`. Sin esto, Cargo busca otros aquí.
+bench = false
+
+[[bench]]
+name = "mayores"
+harness = false
+
+[lints]
+workspace = true

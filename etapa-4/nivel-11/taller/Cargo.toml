@@ -1,0 +1,15 @@
+[package]
+name = "taller"
+description = "Programas cortos de los capítulos del nivel 11"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish = false
+
+[dev-dependencies]
+historial = { path = "../historial" }
+taller-macros = { path = "../taller-macros" }
+
+[lints]
+workspace = true

@@ -1,0 +1,30 @@
+[workspace]
+members = ["registros", "taller"]
+resolver = "3"
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.101"
+license = "MIT OR Apache-2.0"
+
+[workspace.dependencies]
+bumpalo = { version = "3.20.4", features = ["collections"] }
+criterion = "0.8.2"
+crossbeam-utils = "0.8.23"
+memchr = "2.8.4"
+proptest = "1.12.0"
+rayon = "1.12.0"
+rustc-hash = "2.1.5"
+
+[workspace.lints.rust]
+unsafe_op_in_unsafe_fn = "deny"
+unused_must_use = "deny"
+
+[workspace.lints.clippy]
+undocumented_unsafe_blocks = "warn"
+missing_safety_doc = "warn"
+
+[profile.release]
+# Nombres y líneas para el perfilador. No cambia la velocidad.
+debug = "line-tables-only"

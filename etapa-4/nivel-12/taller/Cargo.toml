@@ -1,0 +1,15 @@
+[package]
+name = "taller"
+description = "Programas cortos de los capítulos del nivel 12"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish = false
+
+[dev-dependencies]
+memmap2.workspace = true
+mio.workspace = true
+
+[lints]
+workspace = true

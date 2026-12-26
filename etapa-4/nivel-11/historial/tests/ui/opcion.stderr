@@ -1,0 +1,11 @@
+error: opción desconocida, se esperaba `omitir`
+ --> tests/ui/opcion.rs:5:15
+  |
+5 |     #[resumir(saltar)]
+  |               ^^^^^^
+
+error: opción desconocida, se esperaba `omitir`
+ --> tests/ui/opcion.rs:7:15
+  |
+7 |     #[resumir(ignorar)]
+  |               ^^^^^^^
