@@ -1,4 +1,5 @@
 # Introducción a Rust
+
 Etapa 1 · Nivel 1 | [Libro](../../README.md) · [Etapa](../README.md) · [Mapa editorial](../../MAPA.md)
 
 **[Comenzar por el capítulo 1](01.md)** · [Proyecto guiado](09.md) · [Código completo](presentacion/src/main.rs)
@@ -7,7 +8,7 @@ Al terminar podrás convertir un archivo de texto en un ejecutable, explicar un 
 
 ## Entrada al nivel
 
-Puedes empezar aquí si sabes abrir y guardar un archivo. Una carpeta organiza archivos. Una ruta indica cómo encontrarlos. La terminal recibe órdenes y muestra respuestas. El editor cambia el texto guardado. El compilador traduce ese texto y comprueba reglas. Un programa en ejecución puede recibir datos, calcular con ellos y devolver una salida.
+Este nivel continúa donde lo dejó [Empieza aquí](../inicio/README.md): ya tienes Rust instalado y un programa en marcha, y ahora entenderás cada pieza. El [nivel 0](../nivel-0/README.md) ayuda mucho, pero también puedes entrar directamente si sabes abrir y guardar un archivo. Una carpeta organiza archivos. Una ruta indica cómo encontrarlos. La terminal recibe órdenes y muestra respuestas. El editor cambia el texto guardado. El compilador traduce ese texto y comprueba reglas. Un programa en ejecución puede recibir datos, calcular con ellos y devolver una salida.
 
 Antes de continuar, intenta explicar qué diferencia hay entre el número 3 y el texto «3», qué esperas que ocurra si modificas un archivo después de crear el ejecutable y qué información te gustaría conservar si mañana una modificación rompe el programa. Los capítulos 1, 3 y 8 responden a estas preguntas. Si necesitas practicar rutas por primera vez, tienes un [laboratorio opcional de PowerShell](../nivel-0/06.md).
 
@@ -48,3 +49,30 @@ cargo run --offline --quiet
 ```
 
 Escribe un nombre y pulsa Intro. Haz lo mismo con la meta. Puedes pulsar Intro en cualquiera de las dos preguntas para probar el valor predeterminado. El paquete usa la biblioteca estándar. Una vez instaladas las herramientas de construcción no necesita conexión para estas órdenes. GitHub es opcional.
+
+## Chuleta del nivel
+
+Imprímela o tenla abierta mientras practicas. Las órdenes de Cargo se ejecutan dentro de la carpeta del paquete.
+
+| Quiero | Orden | Capítulo |
+|---|---|---|
+| Saber qué versión uso | `rustc --version` | [2](02.md) |
+| Actualizar Rust | `rustup update` | [2](02.md) |
+| Consultar la documentación | `rustup doc --std` | [2](02.md) |
+| Compilar un archivo suelto | `rustc --edition=2024 archivo.rs` | [3](03.md) |
+| Crear un proyecto | `cargo new nombre` | [4](04.md) |
+| Ejecutar | `cargo run` | [4](04.md) |
+| Elegir entre varios programas | `cargo run --bin nombre` | [4](04.md) |
+| Dar formato | `cargo fmt` | [5](05.md) |
+| Recibir consejos | `cargo clippy` | [5](05.md) |
+| Entender un código de error | `rustc --explain E0308` | [6](06.md) |
+| Comprobar rápido | `cargo check` | [7](07.md) |
+| Construir para entregar | `cargo build --release` | [7](07.md) |
+| Ver qué he cambiado | `git diff` | [8](08.md) |
+| Registrar una versión | `git add` y `git commit` | [8](08.md) |
+| Recuperar un archivo | `git restore archivo` | [8](08.md) |
+| Ejecutar las pruebas | `cargo test` | [9](09.md) |
+
+---
+
+[Anterior · Soluciones del nivel 0](../nivel-0/09.md) · [Siguiente · Por qué Rust pide pruebas antes de ejecutar](01.md)
